@@ -17,4 +17,4 @@ Information security engineer who is passionate about learning new technologies 
 
 [![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=Mmeckawy&rank_icon=percentile&hide_title=true&show_icons=true&include_all_commits=true&theme=nightowl)](https://github-stats-extended.vercel.app)
 <br>
-#[![GitHub Streak](https://streak-stats.demolab.com?user=mmeckawy&theme=tokyonight)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=mmeckawy&theme=nightowl)](https://git.io/streak-stats)
