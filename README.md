@@ -15,6 +15,6 @@ Information security engineer who is passionate about learning new technologies 
 </div>
 <br>
 
-![Anurag's GitHub stats](https://github-stats-jet-delta.vercel.app/api?username=Mmeckawy&show_icons=true&theme=tokyonight&count_private=true)
+![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=Mmeckawy&show_icons=true&theme=tokyonight&count_private=true)
 <br>
 [![GitHub Streak](https://streak-stats.demolab.com?user=mmeckawy&theme=tokyonight)](https://git.io/streak-stats)
